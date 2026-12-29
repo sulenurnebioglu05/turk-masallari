@@ -12,6 +12,6 @@ Proje sayfası nasıl açılır?:
 _____________________________________________________________
 (vize) https://youtu.be/t77An0-9Ccg
 
-(final)
+(final) https://youtu.be/BQ_4lYAtB9M
 
  
